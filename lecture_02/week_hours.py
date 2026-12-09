@@ -11,19 +11,25 @@ Practice: lists and return.
 def week_hours(shifts):
     """Give back the total hours of all shifts in the list."""
     # TODO 1: a chatbot wrote this line. It adds only the first 3 shifts.
-    return shifts[0] + shifts[1] + shifts[2]
+    # add up all shifts in the list using a for loop
+    total_hours = 0
+    for shift in shifts:
+        total_hours += shift
+    return total_hours
 
 
 def shift_count(shifts):
     """Give back the number of shifts."""
     # TODO 2
-    return ...
+    # count the number of shifts in the list
+    num_shifts = len(shifts)
+    return num_shifts
 
 
 def longest_shift(shifts):
     """Give back the longest shift."""
     # TODO 3
-    return ...
+    return max(shifts)
 
 
 # ---------------------------------------------------------------------------
